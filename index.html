@@ -1,30 +1,719 @@
 
-<div class="song" style="margin-top:30px;">
-    <div style="font-size:45px;">💚🙏</div>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Jasleen Kaur 💚</title>
 
-    <h2 style="color:#c4f5d3; margin:15px 0;">
-        Ik Chhota Jeha Sawaal...
-    </h2>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Poppins:wght@300;400;500;600&display=swap');
 
-    <p style="font-size:20px; line-height:2;">
-        Jasleen Kaur,
-        <br><br>
-        Ki tu mere naal Gurdware chalengi?
-        <br>
-        Sirf ajj layi nahi...
-        <br>
-        Balki saari zindagi layi?
-        <br><br>
-        ❤️
-    </p>
+:root {
+    --green: #a7e9b9;
+    --light: #d9f9df;
+    --dark: #061b13;
+    --gold: #e4d49a;
+}
 
-    <p style="font-style:italic; margin-top:15px;">
-        Main chaunda haan ke zindagi de har
-        mod te tera saath hove.
-    </p>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
 
-    <div class="signature">
-        Hamesha tera,<br>
-        Shivam 💚
+body {
+    background: #061b13;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background:
+      radial-gradient(circle at 15% 15%, #1b754b55, transparent 35%),
+      radial-gradient(circle at 85% 75%, #a2e8b322, transparent 35%);
+    pointer-events: none;
+    z-index: -1;
+}
+
+#particles {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+    overflow: hidden;
+}
+
+.particle {
+    position: absolute;
+    bottom: -40px;
+    animation: rise linear infinite;
+    opacity: 0;
+}
+
+@keyframes rise {
+    0% { transform: translateY(0) rotate(0); opacity: 0; }
+    15% { opacity: .6; }
+    100% { transform: translateY(-110vh) rotate(360deg); opacity: 0; }
+}
+
+nav {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    padding: 24px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 5;
+}
+
+.logo {
+    color: var(--green);
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+}
+
+nav a {
+    color: #d7efdf;
+    text-decoration: none;
+    font-size: 13px;
+    margin-left: 22px;
+}
+
+nav a:hover {
+    color: var(--green);
+}
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 110px 20px 70px;
+    position: relative;
+    z-index: 1;
+}
+
+.hero-content {
+    max-width: 800px;
+}
+
+.eyebrow {
+    color: var(--gold);
+    letter-spacing: 5px;
+    font-size: 11px;
+    text-transform: uppercase;
+}
+
+.hero-heart {
+    font-size: 75px;
+    margin: 30px 0;
+    display: inline-block;
+    filter: drop-shadow(0 0 25px #a7e9b988);
+    animation: heartbeat 2s infinite;
+}
+
+@keyframes heartbeat {
+    50% { transform: scale(1.15); }
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(45px, 9vw, 85px);
+    color: var(--light);
+    line-height: 1.15;
+}
+
+.hero-content p {
+    margin: 25px auto;
+    color: #b9d9c4;
+    line-height: 2;
+    font-size: 16px;
+}
+
+.btn {
+    display: inline-block;
+    background: linear-gradient(135deg,#c4f5d1,#76ca94);
+    color: #092b1b;
+    text-decoration: none;
+    padding: 15px 30px;
+    border-radius: 40px;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    transition: .3s;
+    box-shadow: 0 5px 25px #6bda8b33;
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 30px #6bda8b66;
+}
+
+.scroll {
+    margin-top: 65px;
+    color: #83b997;
+    font-size: 12px;
+    letter-spacing: 3px;
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+    50% { transform: translateY(8px); }
+}
+
+section {
+    position: relative;
+    z-index: 1;
+    padding: 100px 7%;
+    text-align: center;
+}
+
+.section-label {
+    color: var(--gold);
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    font-size: 11px;
+}
+
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(32px,5vw,48px);
+    color: var(--light);
+    margin: 15px 0;
+}
+
+.description {
+    color: #a9cbb5;
+    line-height: 1.9;
+    max-width: 580px;
+    margin: 0 auto 35px;
+}
+
+.glass {
+    background: linear-gradient(145deg,#ffffff12,#ffffff05);
+    border: 1px solid #b5e9c329;
+    backdrop-filter: blur(15px);
+    border-radius: 25px;
+    box-shadow: 0 15px 50px #0003;
+}
+
+.memory-grid {
+    max-width: 850px;
+    margin: 40px auto;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 18px;
+}
+
+.memory {
+    min-height: 180px;
+    padding: 25px 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transition: .3s;
+}
+
+.memory:hover {
+    transform: translateY(-8px);
+    border-color: #a7e9b977;
+}
+
+.memory span {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.memory h3 {
+    color: var(--green);
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+.memory p {
+    font-size: 12px;
+    color: #b1cbbb;
+    line-height: 1.7;
+}
+
+.letter {
+    max-width: 720px;
+    margin: 40px auto;
+    padding: 45px 35px;
+    text-align: left;
+}
+
+.letter h3 {
+    color: var(--green);
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    margin-bottom: 25px;
+}
+
+.letter p {
+    color: #d1e8d8;
+    font-size: 15px;
+    line-height: 2.2;
+    margin-bottom: 18px;
+}
+
+.signature {
+    color: var(--green);
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    font-style: italic;
+    margin-top: 25px;
+}
+
+.question-card {
+    max-width: 760px;
+    margin: 40px auto;
+    padding: 55px 30px;
+    border: 1px solid #a7e9b955;
+    background:
+       radial-gradient(circle at center,#1c6241,#0b2d1e 75%);
+    border-radius: 30px;
+    box-shadow: 0 0 60px #4baf6b22;
+}
+
+.question-card .symbol {
+    font-size: 60px;
+    margin-bottom: 25px;
+}
+
+.question-card h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(27px,5vw,43px);
+    color: #d7f9df;
+    margin-bottom: 25px;
+    line-height: 1.4;
+}
+
+.question-card p {
+    color: #c0e0c9;
+    line-height: 2;
+    font-size: 17px;
+}
+
+.answers {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.answers button {
+    min-width: 140px;
+}
+
+.secondary {
+    background: transparent;
+    color: var(--green);
+    border: 1px solid #a7e9b977;
+}
+
+#response {
+    margin-top: 30px;
+    color: #d6f5dc;
+    font-family: 'Playfair Display',serif;
+    font-size: 21px;
+    line-height: 1.7;
+    display: none;
+}
+
+.song-card {
+    max-width: 600px;
+    margin: 35px auto;
+    padding: 35px;
+}
+
+.album {
+    width: 150px;
+    height: 150px;
+    margin: auto;
+    border-radius: 50%;
+    background: radial-gradient(circle,#a7e9b9,#216b45,#092619);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 65px;
+    box-shadow: 0 0 40px #7ddc9b55;
+    animation: spin 12s linear infinite;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+.song-card h3 {
+    font-family: 'Playfair Display',serif;
+    font-size: 27px;
+    color: var(--green);
+    margin: 25px 0 8px;
+}
+
+.song-card p {
+    color: #a9cbb5;
+    font-size: 13px;
+}
+
+.counter-card {
+    max-width: 600px;
+    margin: 35px auto;
+    padding: 40px 20px;
+}
+
+#days {
+    font-family: 'Playfair Display',serif;
+    font-size: clamp(45px,8vw,70px);
+    color: var(--green);
+    margin: 20px 0;
+}
+
+footer {
+    position: relative;
+    z-index: 1;
+    padding: 55px 20px;
+    text-align: center;
+    border-top: 1px solid #ffffff15;
+    color: #8fb69a;
+    font-size: 13px;
+    line-height: 2;
+}
+
+footer strong {
+    color: var(--green);
+}
+
+@media(max-width:650px) {
+    nav { padding: 20px 5%; }
+    nav a { margin-left: 10px; font-size: 11px; }
+    .memory-grid { grid-template-columns: 1fr; }
+    .memory { min-height: 140px; }
+    .letter { padding: 30px 22px; }
+    section { padding: 75px 6%; }
+}
+</style>
+</head>
+
+<body>
+
+<div id="particles"></div>
+
+<nav>
+    <div class="logo">For Jasleen 💚</div>
+    <div>
+        <a href="#memories">Memories</a>
+        <a href="#letter">Letter</a>
+        <a href="#question">A Question</a>
     </div>
-</div>
+</nav>
+
+<!-- HERO -->
+
+<header class="hero">
+    <div class="hero-content">
+
+        <div class="eyebrow">A little corner of the universe</div>
+
+        <div class="hero-heart">💚</div>
+
+        <h1>Jasleen<br>Kaur</h1>
+
+        <p>
+            Pata nahi kiven tu meri zindagi da<br>
+            inna khaas hissa ban gayi.<br>
+            Par ik gall zaroor pata ae...<br>
+            Tere naal har pal khaas lagda ae.
+        </p>
+
+        <a href="#memories" class="btn">Explore your little world ↓</a>
+
+        <div class="scroll">SCROLL DOWN ✨</div>
+    </div>
+</header>
+
+<!-- MEMORIES -->
+
+<section id="memories">
+
+    <div class="section-label">Little things matter</div>
+    <h2 class="section-title">Our Little Universe</h2>
+
+    <p class="description">
+        Kujh yaadan chhotiyan hundiyan ne,
+        par ohna di jagah dil vich bahut vaddi hundi ae.
+    </p>
+
+    <div class="memory-grid">
+
+        <div class="memory glass">
+            <span>🌷</span>
+            <h3>26 August 2025</h3>
+            <p>The beginning of something special.</p>
+        </div>
+
+        <div class="memory glass">
+            <span>💌</span>
+            <h3>Little Conversations</h3>
+            <p>Gallan jo kade khatam nahi hundiyan.</p>
+        </div>
+
+        <div class="memory glass">
+            <span>💚</span>
+            <h3>My Favourite Person</h3>
+            <p>Some people just make life brighter.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- LETTER -->
+
+<section id="letter">
+
+    <div class="section-label">Written from the heart</div>
+    <h2 class="section-title">A Letter For You</h2>
+
+    <p class="description">
+        Kujh gallan jo main tenu dassna chaunda haan.
+    </p>
+
+    <div class="letter glass">
+
+        <h3>Meri Pyaari Jasleen, 💚</h3>
+
+        <p>
+            Mainu nahi pata ke main kade lafzan vich dass
+            sakanga ke tu mere layi kinni khaas ae.
+        </p>
+
+        <p>
+            Teri hassi, teriyan gallan, te tere naal bitaaye
+            chhote-chhote pal mere layi bahut maayne rakhde ne.
+        </p>
+
+        <p>
+            Zindagi vich bahut lok milde ne,
+            par har koi dil de inni kareeb nahi hunda.
+        </p>
+
+        <p>
+            Main chaunda haan ke asi ik duje naal
+            hor vi bahut saariyan yaadan banaiye.
+            Khushiyan vich, mushkilan vich,
+            te zindagi de har mod te.
+        </p>
+
+        <p>
+            Bas ik gall hamesha yaad rakhi...
+            Main tenu bahut pyaar karda haan.
+        </p>
+
+        <div class="signature">
+            Hamesha tera,<br>
+            Shivam 💚
+        </div>
+
+    </div>
+
+</section>
+
+<!-- GURDWARA QUESTION -->
+
+<section id="question">
+
+    <div class="section-label">The most special question</div>
+
+    <div class="question-card">
+
+        <div class="symbol">🙏💚</div>
+
+        <h2>Jasleen Kaur...</h2>
+
+        <p>
+            Ki tu mere naal Gurdware chalengi?
+            <br><br>
+            Sirf ajj layi nahi...
+            <br>
+            Balki saari zindagi layi?
+        </p>
+
+        <p style="margin-top:20px;font-style:italic;">
+            Main chaunda haan ke zindagi de har mod te
+            tera saath hove.
+        </p>
+
+        <div class="answers">
+
+            <button class="btn" onclick="answerYes()">
+                Haan Ji 💚
+            </button>
+
+            <button class="btn secondary" onclick="answerMaybe()">
+                Main sochdi haan 🌷
+            </button>
+
+        </div>
+
+        <div id="response"></div>
+
+    </div>
+
+</section>
+
+<!-- SONG -->
+
+<section id="song">
+
+    <div class="section-label">A song dedicated to you</div>
+
+    <h2 class="section-title">Our Little Melody 🎵</h2>
+
+    <p class="description">
+        Kujh gaane sirf sune nahi jaande...
+        oh kise khaas di yaad ban jaande ne.
+    </p>
+
+    <div class="song-card glass">
+
+        <div class="album">🎵</div>
+
+        <h3>Tere Bin Na Guzara</h3>
+
+        <p>A little song for someone special.</p>
+
+        <a class="btn"
+           style="margin-top:25px;"
+           href="https://www.youtube.com/results?search_query=Tere+Bin+Na+Guzara"
+           target="_blank"
+           rel="noopener noreferrer">
+           Listen to our song ↗
+        </a>
+
+    </div>
+
+</section>
+
+<!-- COUNTER -->
+
+<section id="counter">
+
+    <div class="section-label">And the story continues</div>
+
+    <h2 class="section-title">Every Day Since You 💚</h2>
+
+    <div class="counter-card glass">
+
+        <p>Since our first conversation</p>
+
+        <div id="days">Loading...</div>
+
+        <p>Days of memories and counting.</p>
+
+        <p style="margin-top:20px;color:#a7e9b9;">
+            Har din ik navi yaad. ✨
+        </p>
+
+    </div>
+
+</section>
+
+<footer>
+
+    <p>Made with love, just for you.</p>
+
+    <p style="font-size:25px;margin:12px;">💚</p>
+
+    <strong>Jasleen Kaur & Shivam</strong>
+
+    <p>Ik kahaani jo hor vi sohni honi ae...</p>
+
+</footer>
+
+<script>
+
+// Floating hearts and leaves
+
+const particles = document.getElementById("particles");
+
+function createParticle() {
+
+    const item = document.createElement("div");
+    item.className = "particle";
+
+    const symbols = ["💚","🍃","✨","🌿"];
+    item.textContent =
+        symbols[Math.floor(Math.random()*symbols.length)];
+
+    item.style.left = Math.random()*100 + "vw";
+    item.style.fontSize = (12+Math.random()*17) + "px";
+    item.style.animationDuration = (7+Math.random()*9) + "s";
+
+    particles.appendChild(item);
+
+    setTimeout(() => item.remove(), 16000);
+}
+
+setInterval(createParticle, 700);
+
+
+// First conversation counter
+
+const startDate = new Date(2025, 7, 26, 14, 37);
+
+function updateCounter() {
+
+    const difference = new Date() - startDate;
+    const days = Math.floor(difference / 86400000);
+
+    document.getElementById("days").textContent =
+        days.toLocaleString("en-IN") + " Days";
+}
+
+updateCounter();
+setInterval(updateCounter, 60000);
+
+
+// Gurudwara question responses
+
+function answerYes() {
+
+    const response = document.getElementById("response");
+
+    response.style.display = "block";
+
+    response.innerHTML =
+        "Meri sab ton sohni khushi! 💚🙏<br>" +
+        "Chalo, ikathe bahut saariyan sohniyan yaadan banaiye.<br>" +
+        "<br>Hamesha tera, Shivam ❤️";
+}
+
+function answerMaybe() {
+
+    const response = document.getElementById("response");
+
+    response.style.display = "block";
+
+    response.innerHTML =
+        "Koi jaldi nahi, Jasleen. 🌷<br>" +
+        "Eh sawaal dil ton puchheya ae. " +
+        "Tera jawaab jo vi hove, ohdi izzat hovegi. 💚";
+}
+
+</script>
+
+</body>
+</html>
