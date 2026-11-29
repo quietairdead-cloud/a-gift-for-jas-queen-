@@ -2,538 +2,618 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>For Jasleen Kaur 💚</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For Jasleen Kaur 💚</title>
 
-<style>
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Poppins:wght@300;400;500;600&display=swap');
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
 
-*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
 
-:root{
---green:#a8edba;
---dark:#061a12;
---gold:#e8d7a1;
-}
+    html {
+      scroll-behavior: smooth;
+    }
 
-body{
-background:#061a12;
-color:white;
-font-family:Poppins,sans-serif;
-overflow-x:hidden;
-}
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #071b13;
+      color: #edf8ef;
+      overflow-x: hidden;
+    }
 
-#particles{
-position:fixed;inset:0;
-pointer-events:none;z-index:0;
-overflow:hidden;
-}
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      background:
+        radial-gradient(circle at 15% 20%, rgba(39, 112, 72, .22), transparent 35%),
+        radial-gradient(circle at 85% 75%, rgba(30, 95, 65, .2), transparent 35%);
+      pointer-events: none;
+      z-index: -1;
+    }
 
-.particle{
-position:absolute;bottom:-40px;
-animation:floatUp linear forwards;
-}
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 10;
+      display: flex;
+      justify-content: center;
+      gap: 28px;
+      padding: 18px 12px;
+      background: rgba(5, 24, 16, .85);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(190, 230, 200, .1);
+    }
 
-@keyframes floatUp{
-to{transform:translateY(-110vh) rotate(360deg);opacity:0}
-}
+    nav a {
+      color: #d6eadb;
+      text-decoration: none;
+      font-size: .78rem;
+      transition: color .3s;
+    }
 
-nav{
-position:absolute;top:0;width:100%;
-padding:22px 7%;display:flex;
-justify-content:space-between;align-items:center;
-z-index:3;
-}
+    nav a:hover {
+      color: #9de0ae;
+    }
 
-nav strong{
-font-family:'Playfair Display';
-font-size:23px;color:var(--green);
-}
+    section {
+      padding: 100px 22px;
+      scroll-margin-top: 65px;
+    }
 
-nav a{
-color:#c9e5d1;text-decoration:none;
-font-size:12px;margin-left:14px;
-}
+    .container {
+      width: min(850px, 100%);
+      margin: auto;
+    }
 
-section{
-position:relative;z-index:1;
-padding:100px 7%;text-align:center;
-}
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding-top: 120px;
+    }
 
-.hero{
-min-height:100vh;
-display:flex;align-items:center;
-justify-content:center;
-padding-top:100px;
-background:
-radial-gradient(ellipse at 50% 45%,#1d6742 0%,#103d28 35%,#061a12 75%);
-}
+    .hero-content {
+      max-width: 720px;
+    }
 
-.hero-content{max-width:800px}
+    .eyebrow {
+      color: #a4d9b2;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      font-size: .72rem;
+      margin-bottom: 24px;
+    }
 
-.small{
-color:var(--gold);
-letter-spacing:5px;font-size:11px;
-text-transform:uppercase;
-}
+    h1, h2, h3 {
+      font-family: 'Playfair Display', serif;
+      font-weight: 400;
+    }
 
-.hero h1{
-font-family:'Playfair Display',serif;
-font-size:clamp(48px,10vw,90px);
-line-height:1.15;color:#d8f8df;
-margin:25px 0;
-text-shadow:0 0 35px #9ae8b455;
-}
+    h1 {
+      font-size: clamp(3rem, 9vw, 6rem);
+      line-height: 1.12;
+      color: #e5f5e9;
+    }
 
-.hero-heart{
-font-size:75px;
-filter:drop-shadow(0 0 20px #8de7a9);
-animation:beat 1.6s infinite;
-}
+    h1 span {
+      color: #9bd5a9;
+      font-style: italic;
+    }
 
-@keyframes beat{50%{transform:scale(1.18)}}
+    .hero p {
+      color: #c2d7c8;
+      margin: 25px auto 35px;
+      line-height: 1.9;
+      max-width: 540px;
+      font-weight: 300;
+    }
 
-.hero p{
-color:#c1e2ca;line-height:2;
-margin:20px 0 30px;
-}
+    .button {
+      display: inline-block;
+      padding: 13px 27px;
+      border: 1px solid #8fc99c;
+      border-radius: 40px;
+      color: #e9f8ec;
+      text-decoration: none;
+      transition: .3s;
+      font-size: .85rem;
+    }
 
-.btn{
-display:inline-block;
-border:0;border-radius:40px;
-padding:15px 28px;
-background:linear-gradient(135deg,#d0f7d8,#82d69c);
-color:#103b25;font-weight:600;
-text-decoration:none;cursor:pointer;
-transition:.3s;
-}
+    .button:hover {
+      background: #8fc99c;
+      color: #071b13;
+      transform: translateY(-3px);
+    }
 
-.btn:hover{transform:translateY(-4px);box-shadow:0 0 30px #8de7a955}
+    .section-label {
+      color: #9bd5a9;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      font-size: .7rem;
+      margin-bottom: 15px;
+    }
 
-.section-title{
-font-family:'Playfair Display',serif;
-font-size:clamp(35px,6vw,52px);
-color:#d2f5db;margin:15px 0 25px;
-}
+    h2 {
+      font-size: clamp(2.2rem, 6vw, 3.5rem);
+      color: #e5f5e9;
+      margin-bottom: 22px;
+    }
 
-.sub{
-color:#b4d5bd;line-height:2;
-max-width:600px;margin:0 auto 35px;
-}
+    .intro {
+      color: #bfd4c5;
+      line-height: 1.9;
+      font-size: .95rem;
+      max-width: 650px;
+    }
 
-.glass{
-background:linear-gradient(145deg,#ffffff12,#ffffff05);
-border:1px solid #a8edba35;
-border-radius:25px;
-backdrop-filter:blur(12px);
-box-shadow:0 15px 45px #0004;
-}
+    .story {
+      background: rgba(255, 255, 255, .035);
+      border: 1px solid rgba(190, 230, 200, .12);
+      padding: 32px;
+      border-radius: 22px;
+      margin-top: 35px;
+    }
 
-.grid{
-display:grid;
-grid-template-columns:repeat(3,1fr);
-gap:18px;max-width:900px;margin:auto;
-}
+    .story p {
+      color: #c9dbce;
+      line-height: 2;
+      font-size: .94rem;
+    }
 
-.tile{padding:30px 15px}
-.tile span{font-size:38px}
-.tile h3{font-family:'Playfair Display';color:var(--green);margin:15px 0}
-.tile p{font-size:13px;color:#b4d5bd;line-height:1.8}
+    .timeline {
+      margin-top: 40px;
+      display: grid;
+      gap: 22px;
+    }
 
-.letter{
-max-width:700px;margin:35px auto;
-padding:40px;text-align:left;
-}
+    .memory-card {
+      background: rgba(255, 255, 255, .045);
+      border: 1px solid rgba(190, 230, 200, .14);
+      border-radius: 20px;
+      padding: 28px;
+      transition: transform .3s, border-color .3s;
+    }
 
-.letter h3{
-font-family:'Playfair Display';
-color:var(--green);font-size:29px;margin-bottom:25px;
-}
+    .memory-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(157, 224, 174, .5);
+    }
 
-.letter p{
-color:#d4ead9;line-height:2.2;
-margin-bottom:17px;
-}
+    .memory-date {
+      color: #9bd5a9;
+      font-size: .76rem;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+    }
 
-.signature{
-font-family:'Playfair Display';
-font-style:italic;color:var(--green);
-font-size:24px;margin-top:25px;
-}
+    .memory-card h3 {
+      font-size: 1.65rem;
+      margin: 12px 0;
+      color: #e5f5e9;
+    }
 
-.proposal{
-max-width:780px;margin:40px auto;
-padding:60px 25px;
-background:radial-gradient(circle at center,#1c7045,#0c3020 70%);
-border:1px solid #a8edba77;
-border-radius:30px;
-box-shadow:0 0 70px #59b77925;
-}
+    .memory-card p {
+      color: #bfd4c5;
+      line-height: 1.8;
+      font-size: .9rem;
+    }
 
-.proposal-icon{font-size:65px;margin-bottom:25px}
+    .letter {
+      background: linear-gradient(145deg, rgba(24, 68, 45, .65), rgba(10, 37, 25, .8));
+      border: 1px solid rgba(190, 230, 200, .18);
+      border-radius: 24px;
+      padding: clamp(25px, 6vw, 48px);
+      margin-top: 35px;
+    }
 
-.proposal h2{
-font-family:'Playfair Display';
-font-size:clamp(30px,6vw,49px);
-color:#d9f8df;line-height:1.4;
-margin-bottom:25px;
-}
+    .letter p {
+      color: #d1e3d5;
+      line-height: 2.1;
+      font-size: .94rem;
+      margin-bottom: 20px;
+    }
 
-.proposal p{
-font-size:17px;line-height:2;
-color:#d0e9d6;
-}
+    .letter-ending {
+      margin-top: 35px;
+      padding-top: 30px;
+      border-top: 1px solid rgba(255, 255, 255, .2);
+      text-align: center;
+    }
 
-.answers{
-display:flex;justify-content:center;
-gap:15px;flex-wrap:wrap;margin-top:35px;
-}
+    .letter-ending p {
+      color: #e0f3e4;
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1.25rem, 4vw, 1.8rem);
+      line-height: 1.8;
+      margin-bottom: 18px;
+    }
 
-.secondary{
-background:transparent;
-border:1px solid #a8edba;
-color:#c5f1d0;
-}
+    .letter-ending span {
+      color: #9bd5a9;
+      font-size: .9rem;
+    }
 
-#answer{
-display:none;margin-top:35px;
-font-family:'Playfair Display';
-font-size:22px;line-height:1.8;
-color:#d8f8df;
-animation:appear .8s ease;
-}
+    .song-card {
+      margin-top: 35px;
+      padding: 30px;
+      border-radius: 20px;
+      background: rgba(255, 255, 255, .045);
+      border: 1px solid rgba(190, 230, 200, .14);
+    }
 
-@keyframes appear{
-from{opacity:0;transform:translateY(15px)}
-to{opacity:1;transform:translateY(0)}
-}
+    .song-card h3 {
+      font-size: 1.6rem;
+      margin-bottom: 12px;
+    }
 
-.song{
-max-width:550px;margin:35px auto;padding:35px;
-}
+    .song-card p {
+      color: #bfd4c5;
+      line-height: 1.8;
+      margin-bottom: 22px;
+      font-size: .9rem;
+    }
 
-.disc{
-height:145px;width:145px;
-border-radius:50%;margin:auto;
-display:flex;align-items:center;justify-content:center;
-font-size:55px;
-background:radial-gradient(circle,#d0f7d8,#286e46,#092519);
-box-shadow:0 0 35px #a8edba55;
-}
+    .counter {
+      margin-top: 35px;
+      padding: 30px;
+      background: rgba(255, 255, 255, .04);
+      border-radius: 20px;
+      border: 1px solid rgba(190, 230, 200, .12);
+      text-align: center;
+    }
 
-.song h3{
-font-family:'Playfair Display';
-font-size:27px;color:var(--green);margin:25px 0 10px;
-}
+    .counter-number {
+      color: #a7dfb4;
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2.5rem, 8vw, 4rem);
+    }
 
-.song p{color:#b4d5bd;font-size:13px}
+    .counter p {
+      color: #bfd4c5;
+      font-size: .85rem;
+      margin-top: 8px;
+    }
 
-.counter{
-max-width:550px;margin:35px auto;padding:40px 20px;
-}
+    .proposal {
+      text-align: center;
+      padding-top: 110px;
+      padding-bottom: 120px;
+    }
 
-#days{
-font-family:'Playfair Display';
-font-size:clamp(42px,8vw,70px);
-color:var(--green);margin:20px 0;
-}
+    .proposal h2 {
+      max-width: 700px;
+      margin: 0 auto 20px;
+    }
 
-footer{
-position:relative;z-index:1;
-text-align:center;padding:55px 15px;
-border-top:1px solid #ffffff18;
-color:#9cbca5;line-height:2;
-}
+    .proposal p {
+      color: #bfd4c5;
+      line-height: 1.9;
+      margin-bottom: 30px;
+    }
 
-footer strong{color:var(--green)}
+    .response-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+    }
 
-@media(max-width:650px){
-.grid{grid-template-columns:1fr}
-.tile{padding:25px}
-.letter{padding:27px 22px}
-nav{padding:18px 5%}
-nav a{font-size:10px;margin-left:8px}
-section{padding:75px 6%}
-}
-</style>
+    button {
+      font-family: 'Poppins', sans-serif;
+      cursor: pointer;
+      background: transparent;
+    }
+
+    .response {
+      border: 1px solid #8fc99c;
+      color: #e5f5e9;
+      padding: 13px 25px;
+      border-radius: 40px;
+      transition: .3s;
+    }
+
+    .response:hover {
+      background: #8fc99c;
+      color: #071b13;
+    }
+
+    #responseMessage {
+      color: #a7dfb4;
+      margin-top: 25px;
+      min-height: 30px;
+      font-family: 'Playfair Display', serif;
+      font-size: 1.25rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px 15px;
+      border-top: 1px solid rgba(190, 230, 200, .1);
+      color: #8eaa96;
+      font-size: .78rem;
+    }
+
+    .floating-heart {
+      position: fixed;
+      bottom: -30px;
+      color: rgba(139, 207, 155, .22);
+      pointer-events: none;
+      animation: floatUp linear forwards;
+      z-index: -1;
+    }
+
+    @keyframes floatUp {
+      from {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+      }
+      15% {
+        opacity: 1;
+      }
+      to {
+        transform: translateY(-110vh) rotate(35deg);
+        opacity: 0;
+      }
+    }
+
+    @media (max-width: 600px) {
+      nav {
+        gap: 15px;
+      }
+
+      nav a {
+        font-size: .68rem;
+      }
+
+      section {
+        padding: 80px 20px;
+      }
+
+      .story, .memory-card {
+        padding: 23px;
+      }
+    }
+  </style>
 </head>
 
 <body>
 
-<div id="particles"></div>
-
-<nav>
-<strong>For Jasleen 💚</strong>
-<div>
-<a href="#story">Our Story</a>
-<a href="#letter">Letter</a>
-<a href="#proposal">The Question</a>
-</div>
-</nav>
-
-<!-- OPENING -->
-
-<section class="hero">
-<div class="hero-content">
-
-<div class="small">A little world made just for you</div>
-
-<div class="hero-heart">💚</div>
-
-<h1>Jasleen Kaur</h1>
-
-<p>
-Pata nahi kiven tu meri zindagi da<br>
-inna khaas hissa ban gayi.<br><br>
-Par ik gall zaroor pata ae...<br>
-Main bahut khush haan ke tu meri zindagi vich aayi.
-</p>
-
-<a href="#story" class="btn">Open Your Little World ↓</a>
-
-</div>
-</section>
-
-<!-- STORY -->
-
-<section id="story">
-
-<div class="small">Every story has a beginning</div>
-<h2 class="section-title">Our Little Story ✨</h2>
-
-<p class="sub">
-26 August 2025. Ik chhoti jehi gallbaat,
-jis ton mainu nahi pata si ke inniyan yaadan jud jaan giyan.
-</p>
-
-<div class="grid">
-
-<div class="tile glass">
-<span>🌷</span>
-<h3>26 August 2025</h3>
-<p>The day our story began.</p>
-</div>
-
-<div class="tile glass">
-<span>💌</span>
-<h3>Our Conversations</h3>
-<p>Gallan jo dil de kareeb ho gayian.</p>
-</div>
-
-<div class="tile glass">
-<span>💚</span>
-<h3>Our Memories</h3>
-<p>Little moments that mean so much.</p>
-</div>
-
-</div>
-</section>
-
-<!-- LOVE LETTER -->
-
-<section id="letter">
-
-<div class="small">From my heart to yours</div>
-<h2 class="section-title">A Letter For You</h2>
-
-<div class="letter glass">
-
-<h3>Meri Pyaari Jasleen, 💚</h3>
-
-<p>
-Mainu nahi pata ke main kade lafzan vich dass
-sakanga ke tu mere layi kinni khaas ae.
-</p>
-
-<p>
-Teri hassi, teriyan gallan, te tere naal bitaaye
-chhote-chhote pal mere layi bahut maayne rakhde ne.
-</p>
-
-<p>
-Zindagi vich bahut lok milde ne,
-par har koi dil de inni kareeb nahi hunda.
-</p>
-
-<p>
-Main chaunda haan ke asi ik duje naal
-hor vi bahut saariyan yaadan banaiye.
-Khushiyan vich, mushkilan vich,
-te zindagi de har mod te.
-</p>
-
-<p>
-Bas ik gall hamesha yaad rakhi...
-</p>
-
-<p style="color:#a8edba;font-weight:600">
-Main tenu bahut pyaar karda haan. 💚
-</p>
-
-<div class="signature">
-Hamesha tera,<br>
-Shivam 💚
-</div>
-
-</div>
-</section>
-
-<!-- THE PROPOSAL -->
-
-<section id="proposal">
-
-<div class="small">There's something I want to ask you</div>
-
-<div class="proposal">
-
-<div class="proposal-icon">🙏💚</div>
-
-<h2>Jasleen Kaur...</h2>
-
-<p>
-Ki tu mere naal Gurdware chalengi?
-<br><br>
-Sirf ajj layi nahi...
-<br>
-Balki saari zindagi layi?
-</p>
-
-<p style="margin-top:25px;font-style:italic">
-Main chaunda haan ke zindagi de har mod te
-tera saath hove.
-</p>
-
-<div class="answers">
-
-<button class="btn" onclick="answerYes()">
-Haan Ji 💚
-</button>
-
-<button class="btn secondary" onclick="answerMaybe()">
-Main sochdi haan 🌷
-</button>
-
-</div>
-
-<div id="answer"></div>
-
-</div>
-
-</section>
-
-<!-- SONG -->
-
-<section id="song">
-
-<div class="small">A song that reminds me of you</div>
-<h2 class="section-title">Our Little Melody 🎵</h2>
-
-<p class="sub">
-Kujh gaane sirf gaane nahi hunde,
-oh kise khaas di yaad ban jaande ne.
-</p>
-
-<div class="song glass">
-
-<div class="disc">🎵</div>
-
-<h3>Tere Bin Na Guzara</h3>
-
-<p>Dedicated to Jasleen Kaur, with love.</p>
-
-<a class="btn" style="margin-top:25px"
-href="https://www.youtube.com/results?search_query=Tere+Bin+Na+Guzara"
-target="_blank" rel="noopener noreferrer">
-Listen to our song 🎧
-</a>
-
-</div>
-
-</section>
-
-<!-- DAYS -->
-
-<section id="counter">
-
-<div class="small">And the story continues</div>
-<h2 class="section-title">Every Day Since You</h2>
-
-<div class="counter glass">
-
-<p>Since our first conversation</p>
-
-<div id="days">Loading...</div>
-
-<p style="color:#a8edba">Har din ik navi yaad. 💚</p>
-
-</div>
-</section>
-
-<footer>
-<p>Made with love, just for you.</p>
-<p style="font-size:30px">💚</p>
-<strong>Jasleen Kaur & Shivam</strong>
-<p>Ik kahaani jo hor vi sohni honi ae...</p>
-</footer>
-
-<script>
-
-// Floating decorations
-
-function createParticle(){
-const item=document.createElement("div");
-item.className="particle";
-
-const symbols=["💚","🍃","✨","🌿","♡"];
-item.textContent=symbols[Math.floor(Math.random()*symbols.length)];
-
-item.style.left=Math.random()*100+"vw";
-item.style.fontSize=(14+Math.random()*18)+"px";
-item.style.animationDuration=(7+Math.random()*9)+"s";
-
-document.getElementById("particles").appendChild(item);
-setTimeout(()=>item.remove(),17000);
-}
-
-setInterval(createParticle,650);
-
-
-// First conversation counter
-
-const startDate=new Date(2025,7,26,14,37);
-
-function updateCounter(){
-const days=Math.floor((new Date()-startDate)/86400000);
-document.getElementById("days").textContent=
-days.toLocaleString("en-IN")+" Days";
-}
-
-updateCounter();
-setInterval(updateCounter,60000);
-
-
-// Proposal responses
-
-function answerYes(){
-const box=document.getElementById("answer");
-box.style.display="block";
-box.innerHTML=
-"Meri sab ton sohni khushi! 💚🙏<br><br>"+
-"Chalo, ikathe bahut saariyan sohniyan yaadan banaiye.<br><br>"+
-"Hamesha tera,<br>Shivam ❤️";
-}
-
-function answerMaybe(){
-const box=document.getElementById("answer");
-box.style.display="block";
-box.innerHTML=
-"Koi jaldi nahi, Jasleen. 🌷<br><br>"+
-"Eh sawaal dil ton puchheya ae. "+
-"Tera jawaab jo vi hove, ohdi izzat hovegi. 💚";
-}
-
-</script>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#story">Our Story</a>
+    <a href="#memories">Memories</a>
+    <a href="#letter">Letter</a>
+    <a href="#song">Song</a>
+  </nav>
+
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <div class="eyebrow">A little place on the internet</div>
+      <h1>For <span>Jasleen</span></h1>
+      <p>
+        Some people become special without even trying.
+        This little corner is for you, and for the memories
+        that made this story worth writing.
+      </p>
+      <a href="#story" class="button">Read our story</a>
+    </div>
+  </section>
+
+  <section id="story">
+    <div class="container">
+      <div class="section-label">Where it began</div>
+      <h2>Every story has a beginning.</h2>
+      <p class="intro">
+        Ours began with a conversation. Nothing extraordinary
+        had to happen that day. Sometimes the smallest moments
+        end up becoming the ones we remember most.
+      </p>
+
+      <div class="story">
+        <p>
+          I never knew that one conversation could become such
+          a meaningful part of my life. Slowly, the little
+          moments, the conversations and the memories started
+          finding their own place in my heart.
+        </p>
+        <p>
+          And somewhere along the way, you became someone
+          I wanted to make more memories with.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="memories">
+    <div class="container">
+      <div class="section-label">A few important moments</div>
+      <h2>Our timeline.</h2>
+      <p class="intro">
+        Two dates. Two moments. A little reminder of how
+        this story has unfolded.
+      </p>
+
+      <div class="timeline">
+
+        <div class="memory-card">
+          <div class="memory-date">26 August 2025 · 14:37</div>
+          <h3>The Day We Met</h3>
+          <p>
+            One ordinary conversation that became the beginning
+            of something special. A date worth remembering.
+          </p>
+        </div>
+
+        <div class="memory-card">
+          <div class="memory-date">17 November 2026 · 18:18</div>
+          <h3>The Day You Accepted My Request</h3>
+          <p>
+            A little moment that became another beautiful
+            memory in this story. Ik hor sohni yaad,
+            saadi kahaani vich. 💚
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="letter">
+    <div class="container">
+      <div class="section-label">Something from me to you</div>
+      <h2>A letter for you.</h2>
+
+      <div class="letter">
+        <p>Dear Jasleen,</p>
+
+        <p>
+          I don't think words can always explain what someone
+          means to us. Sometimes, even the longest paragraphs
+          feel too small to describe the happiness that certain
+          people bring into our lives.
+        </p>
+
+        <p>
+          I wanted to make something that you could look at
+          whenever you wanted to remember these moments.
+          Not something perfect, but something made with
+          genuine care and thought.
+        </p>
+
+        <p>
+          Thank you for being part of this story.
+          I hope we keep making memories, sharing smiles
+          and discovering more beautiful moments together.
+        </p>
+
+        <p>
+          This little website is just one way of saying
+          that these moments matter to me.
+        </p>
+
+        <div class="letter-ending">
+          <p>
+            Ki tu mere naal Gurdware chalengi?<br>
+            Sirf ajj layi nahi...<br>
+            Balki saari zindagi layi? 💚
+          </p>
+          <span>— Shivam</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="song">
+    <div class="container">
+      <div class="section-label">A song to remember</div>
+      <h2>One for you.</h2>
+
+      <div class="song-card">
+        <h3>Tere Bin Na Guzara</h3>
+        <p>
+          Some songs just seem to fit a moment.
+          This one deserved a little place here.
+        </p>
+        <a
+          class="button"
+          href="https://www.youtube.com/results?search_query=Tere+Bin+Na+Guzara"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Listen to the song
+        </a>
+      </div>
+
+      <div class="counter">
+        <div class="counter-number" id="daysTogether">0</div>
+        <p>days since our first conversation</p>
+        <p>26 August 2025 · 14:37</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="proposal" id="proposal">
+    <div class="container">
+      <div class="section-label">One little question</div>
+      <h2>And there's something I'd like to ask you.</h2>
+      <p>
+        Some questions deserve to be asked with all the
+        sincerity in the world.
+      </p>
+
+      <div class="response-buttons">
+        <button class="response" onclick="showResponse('haan')">
+          Haan Ji 💚
+        </button>
+
+        <button class="response" onclick="showResponse('think')">
+          Main sochdi haan 🌷
+        </button>
+      </div>
+
+      <div id="responseMessage"></div>
+    </div>
+  </section>
+
+  <footer>
+    Made with care, for Jasleen Kaur. 💚
+    <br>
+    — Shivam
+  </footer>
+
+  <script>
+    // Days since the first conversation
+    const firstConversation = new Date(2025, 7, 26, 14, 37);
+    const now = new Date();
+
+    const difference = now - firstConversation;
+    const days = Math.max(0, Math.floor(
+      difference / (1000 * 60 * 60 * 24)
+    ));
+
+    document.getElementById("daysTogether").textContent = days;
+
+    // Response messages
+    function showResponse(answer) {
+      const message = document.getElementById("responseMessage");
+
+      if (answer === "haan") {
+        message.textContent =
+          "A memory I hope we will always cherish. 💚";
+      } else {
+        message.textContent =
+          "Take your time. Your feelings and your answer matter. 🌷";
+      }
+    }
+
+    // Subtle floating hearts
+    function createHeart() {
+      const heart = document.createElement("div");
+      heart.className = "floating-heart";
+      heart.textContent = "♥";
+
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.fontSize = (12 + Math.random() * 18) + "px";
+      heart.style.animationDuration = (9 + Math.random() * 9) + "s";
+
+      document.body.appendChild(heart);
+
+      setTimeout(() => heart.remove(), 18000);
+    }
+
+    setInterval(createHeart, 1400);
+  </script>
 
 </body>
 </html>
